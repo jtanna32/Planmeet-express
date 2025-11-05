@@ -13,6 +13,7 @@ dotenv.config();
  * If invalid or missing, returns 401/403 error.
  */
 export const verifyToken = (req, res, next) => {
+    console.log("Verifying token...");
     try {
         const authHeader = req.headers.authorization;
 
